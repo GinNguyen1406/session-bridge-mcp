@@ -1,0 +1,15 @@
+{
+  "name": "session-bridge-mcp",
+  "version": "1.0.0",
+  "description": "MCP server — bridge context giữa Claude Code sessions và Co-work tasks",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "datnt32@vng.com.vn",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
